@@ -100,7 +100,7 @@ await writeFile(path.join(ROOT, 'index.html'), render('/'));
   }
   body += '</section>';
   const { document: d } = parseHTML(template);
-  d.title = '마크 전체 조합법 ' + items.length + '개 - 분류별로 한눈에 보기';
+  d.title = '마크 전체 조합법 목록 – 분류별로 한눈에 | Mark Craft Ko';
   const desc = '🧭 도구·무기·방어구·블록·레드스톤·식량까지! 마인크래프트 아이템 ' + items.length + '개 조합법을 분류별로 한 페이지에 모았어요. 이름만 누르면 재료와 배치가 바로 나와요.';
   d.querySelector('meta[name="description"]').setAttribute('content', desc);
   d.querySelector('meta[property="og:title"]').setAttribute('content', d.title);
