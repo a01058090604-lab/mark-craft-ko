@@ -25,6 +25,7 @@ const fallbackTexture=id=>'https://blockrender.dev/render/item/'+encodeURICompon
 const fallbackBlockTexture=id=>'https://blockrender.dev/render/block/'+encodeURIComponent(cleanId(id))+'.png?size=128';
 const chestTexture='/assets/chest.png';
 const $=id=>document.getElementById(id);
+const HOME_TITLE=document.title, HOME_DESC=document.querySelector('meta[name="description"]')?.content||'';
 let currentEdition='java', items=[], itemById=new Map(), dataStatus='';
 /* 각 에디션 데이터는 외부에서 불러옵니다. HTML 안에 조합법 전체를 넣지 않습니다.
    브라우저 세션 안에서만 캐시해 전환할 때 같은 데이터를 반복 다운로드하지 않습니다. */
@@ -99,7 +100,7 @@ function updateSeo(title,description,path,item){
    "description":description,
    "url":canonical.href,
    "inLanguage":"ko-KR",
-   "isPartOf":{"@type":"WebSite","name":"마인크래프트 아이템 조합법","url":"https://mark-craft-ko.vercel.app/"},
+   "isPartOf":{"@type":"WebSite","name":"Mark Craft Ko","url":"https://mark-craft-ko.vercel.app/"},
    "breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
     {"@type":"ListItem","position":1,"name":"홈","item":"https://mark-craft-ko.vercel.app/"},
     {"@type":"ListItem","position":2,"name":item.name+" 조합법","item":canonical.href}
@@ -108,8 +109,8 @@ function updateSeo(title,description,path,item){
   }:{
    "@context":"https://schema.org",
    "@type":"WebSite",
-   "name":"마인크래프트 아이템 조합법",
-   "alternateName":"마크 조합법",
+   "name":"Mark Craft Ko",
+   "alternateName":["마크 조합법","마크크래프트"],
    "url":"https://mark-craft-ko.vercel.app/",
    "inLanguage":"ko-KR",
    "description":"마인크래프트 아이템별 조합 재료와 제작 방법을 한국어로 검색하고 확인하는 팬 제작 가이드."
@@ -128,12 +129,17 @@ function route(){
    $('home').style.display='none';$('recipePage').classList.add('show');renderRecipe(item);window.scrollTo(0,0);
    const path='/recipe/'+String(item.id).replace(/_/g,'-');
    const mats=recipeParts(item).materials.map(([id,name,count,group])=>(group?group.label:name)+' '+count+'개').join(', ');
-   updateSeo(item.name+' 조합법 - 마크 '+item.name+' 만드는 법·재료 | Mark Craft Ko','마인크래프트 '+item.name+' 조합법'+(mats?': '+mats+' 필요.':'.')+(getUses(item.id).length?' 조합대 배치와 재료 개수, '+euro(item.name)+' 만들 수 있는 아이템까지 한눈에 확인하세요.':' 조합대 배치와 재료 개수를 그림으로 한눈에 확인하세요.'),path,item);
+   const r=item.recipeRaw,size=recipeShapeSize(r),cnt=resultCount(r),station=/furnace|smoker|campfire|stonecutter|smithing|blast_furnace/i.test(r.type||'');
+   const where=station?'전용 블록에서 제작':(size&&size.w<=2&&size.h<=2?'작업대 없이 인벤토리에서 제작 가능':'작업대 필요');
+   const uses=getUses(item.id).length;
+   const title='마크 '+item.name+' 조합법'+(mats&&mats.length<=18?' ('+mats+')':'')+' - 배치 그림으로 한눈에';
+   const desc='✅ 재료: '+(mats||'조합법 참고')+' ✅ '+where+' ✅ 한 번에 '+cnt+'개 제작. '+item.name+' 만드는 법을 조합대 배치 그림으로 바로 확인하세요.'+(uses?' '+euro(item.name)+' 만드는 아이템 '+uses+'가지도 함께 정리했어요.':'');
+   updateSeo(title,desc,path,item);
    return;
   }
  }
  $('home').style.display='block';$('recipePage').classList.remove('show');
- updateSeo('마인크래프트 조합법 - 마크 아이템 제작법·재료 검색 | Mark Craft Ko','마인크래프트 조합법을 쉽고 빠르게 검색하세요. 다이아몬드 곡괭이, 검, 작업대, 화로, 횃불 등 아이템별 제작 재료와 조합대 배치를 한국어로 확인할 수 있습니다.','/');
+ updateSeo(HOME_TITLE,HOME_DESC,'/');
 }
 async function fetchJson(url){const r=await fetch(url);if(!r.ok)throw new Error('데이터 요청 실패 '+r.status+' '+url);return r.json()}
 function classify(id){if(/^(wooden|stone|iron|golden|diamond|netherite)_sword$|^(bow|crossbow|trident|mace)$/.test(id))return '무기';if(/^(wooden|stone|iron|golden|diamond|netherite)_(pickaxe|axe|shovel|hoe)$|^(shears|fishing_rod|flint_and_steel|brush|spyglass)$/.test(id))return '도구';if(/^(leather|chainmail|iron|golden|diamond|netherite)_(helmet|chestplate|leggings|boots)$|^(turtle_helmet|shield|elytra)$/.test(id))return '방어구';if(/^(apple|golden_apple|enchanted_golden_apple|bread|beef|cooked_beef|porkchop|cooked_porkchop|chicken|cooked_chicken|carrot|golden_carrot|potato|baked_potato|cookie|cake|pumpkin_pie|beetroot_soup|mushroom_stew|rabbit_stew|salmon|cooked_salmon|cod|cooked_cod|melon_slice|dried_kelp|honey_bottle)$/.test(id))return '식량';if(/^(potion|splash_potion|lingering_potion|tipped_arrow)$/.test(id))return '물약';if(/^(redstone|redstone_|piston$|sticky_piston$|hopper$|observer$|dispenser$|dropper$|lever$|target$|daylight_detector$|tripwire_hook$|repeater$|comparator$|rail$|powered_rail$|detector_rail$|activator_rail$)/.test(id))return '레드스톤';if(/(_planks|_log|_wood|_stem|_hyphae|_block|_bricks|_slab|_stairs|_fence|_fence_gate|_door|_trapdoor|_glass|_pane|_wool)$|^(stone|cobblestone|glass|bricks|crafting_table|furnace|chest|barrel|bookshelf|obsidian|sand|gravel|dirt|grass_block)$/.test(id))return '블록';return '기타'}
@@ -186,7 +192,7 @@ async function loadEdition(edition){
    }
    const preparedItems=rawItems.map(raw=>{
     const id=String(raw.name||'').replace(/^minecraft:/,'');
-    const variants=recipesByOutput.get(id)||[];
+    const usesCharcoal=r=>gridFromRecipe(r,numeric).includes('charcoal');const variants=(recipesByOutput.get(id)||[]).slice().sort((a,b)=>usesCharcoal(a)-usesCharcoal(b));
     const r=variants[0]||null;
     const aliases=[id.replace(/_/g,' '),id,...(searchAliases[id]||[]),...(extraSearchAliases[id]||[])];
     const name=humanName(id,raw.displayName);
