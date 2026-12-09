@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "prerender": "node scripts/build.mjs"
   },
   "devDependencies": {
     "linkedom": "^0.18.0"

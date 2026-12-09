@@ -5,7 +5,7 @@
 
 ```bash
 npm install
-npm run build
+npm run prerender
 ```
 
 - `src/template.html`: 모든 페이지의 뼈대 (직접 수정하는 파일)
