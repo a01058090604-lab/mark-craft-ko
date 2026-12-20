@@ -19,11 +19,12 @@ const today = new Date().toISOString().slice(0, 10);
 const template = await readFile(path.join(ROOT, 'src/template.html'), 'utf8');
 const appJs = await readFile(path.join(ROOT, 'assets/app.js'), 'utf8');
 const guidesJs = await readFile(path.join(ROOT, 'assets/guides.js'), 'utf8');
+const visitJs = await readFile(path.join(ROOT, 'assets/visit.js'), 'utf8');
 const appCss = await readFile(path.join(ROOT, 'assets/app.css'), 'utf8');
 
 // assets는 7일간 캐시되므로, 내용이 바뀌면 주소(?v=)도 바꿔 방문자가 바로 새 파일을 받게 합니다.
-const version = createHash('sha256').update(appJs + guidesJs + appCss).digest('hex').slice(0, 8);
-const withVersion = html => html.replace(/(\/assets\/(?:app|guides)\.(?:js|css))"/g, '$1?v=' + version + '"');
+const version = createHash('sha256').update(appJs + guidesJs + appCss + visitJs).digest('hex').slice(0, 8);
+const withVersion = html => html.replace(/(\/assets\/(?:app|guides|visit)\.(?:js|css))"/g, '$1?v=' + version + '"');
 
 // sitemap의 수정일은 제목·설명·본문이 실제로 바뀐 페이지만 오늘로 바꿉니다.
 const oldDates = new Map();
@@ -138,7 +139,7 @@ for (const f of await readdir(path.join(ROOT, 'recipe'))) {
     '@context': 'https://schema.org', '@type': 'CollectionPage', name: d.title, description: desc, url: SITE + '/recipes', inLanguage: 'ko-KR',
   });
   d.querySelector('main').innerHTML = body;
-  d.querySelectorAll('script[src^="/assets/"]').forEach(x => x.remove());
+  d.querySelectorAll('script[src="/assets/app.js"],script[src="/assets/guides.js"]').forEach(x => x.remove());
   d.querySelectorAll('.nav a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '/recipes'));
   await save('/recipes', 'recipes.html', '<!doctype html>\n' + d.documentElement.toString());
 }
