@@ -114,3 +114,4 @@ a.item-card .recipe-btn{display:flex;align-items:center;justify-content:center}
 .guide-panel pre{margin:0 0 14px;padding:12px 13px;background:#03090d;border:1px solid #304750;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.6;color:#c9f29a;user-select:all}
 .guide-table{overflow-x:auto;margin:0 0 12px}.guide-table table{width:100%;border-collapse:collapse;font-size:14px}
 .guide-table th,.guide-table td{border:1px solid #304750;padding:9px 11px;text-align:left;line-height:1.5;color:#d3dde0}.guide-table th{background:#0b1820;color:#f4f8f1}
+.card-panel img{display:block;width:100%;height:auto;border-radius:8px}.card-panel p{color:#b5c0c6;font-size:13px;margin:10px 0 0}

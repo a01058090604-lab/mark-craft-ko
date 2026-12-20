@@ -1,3 +1,5 @@
+// 조합법 그림(assets/cards/<아이템>.png)이 있는 아이템. 그림은 scripts/make-cards.py로 만듭니다.
+window.__cards=['respawn_anchor','lodestone','recovery_compass','crafter','spyglass','lightning_rod','beehive','stonecutter','loom','smoker','lectern','blast_furnace','grindstone','smithing_table','cartography_table','composter','daylight_detector','target','observer','tripwire_hook','end_crystal','wolf_armor','lead','scaffolding','fletching_table','chiseled_bookshelf','calibrated_sculk_sensor','soul_campfire','jukebox','cauldron','turtle_helmet','mace','item_frame'];
 // 검색이 많은 아이템의 추가 설명. 키는 아이템 ID(밑줄), html은 레시피 페이지 본문에 그대로 들어갑니다.
 // title/desc는 검색 결과에 보이는 제목과 설명입니다. 고친 뒤에는 npm run prerender를 실행하세요.
 window.__guides={
