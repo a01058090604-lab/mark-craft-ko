@@ -31,7 +31,7 @@ if (existsSync(path.join(ROOT, 'sitemap.xml'))) {
   const old = await readFile(path.join(ROOT, 'sitemap.xml'), 'utf8');
   for (const m of old.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)</g)) oldDates.set(m[1], m[2]);
 }
-const visible = html => [/<title>[^<]*/, /<meta name="description"[^>]*/, html.includes('class="recipe-page show"') ? /<section class="recipe-page[\s\S]*<\/main>/ : /<main>[\s\S]*<\/main>/].map(r => html.match(r)?.[0]).join();
+const visible = html => [/<title>[^<]*/, /<meta name="description"[^>]*/, html.includes('class="recipe-page show"') ? /<section class="recipe-page[\s\S]*<\/main>/ : /<main>[\s\S]*<\/main>/].map(r => html.match(r)?.[0]).join().replace(/<p id="recipeDesc">[^<]*<\/p>/, '');
 const dates = new Map();
 async function save(url, file, html) {
   const full = path.join(ROOT, file);
