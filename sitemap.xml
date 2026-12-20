@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://mark-craft-ko.vercel.app/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipes</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/granite</loc><lastmod>2026-12-20</lastmod></url>
@@ -8,7 +8,7 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-diorite</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/andesite</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-andesite</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-deepslate</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-deepslate</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/tuff-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/tuff-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/tuff-wall</loc><lastmod>2026-12-09</lastmod></url>
@@ -24,18 +24,18 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-tuff-bricks</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/dripstone-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/coarse-dirt</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-planks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-planks</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-planks</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-planks</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-mosaic</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/coal-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/raw-iron-block</loc><lastmod>2026-12-09</lastmod></url>
@@ -43,7 +43,7 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/raw-gold-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/amethyst-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/iron-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/copper-block</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/copper-block</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/gold-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/diamond-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/netherite-block</loc><lastmod>2026-12-09</lastmod></url>
@@ -63,7 +63,7 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/exposed-cut-copper-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/weathered-cut-copper-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/oxidized-cut-copper-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-copper-block</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-copper-block</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-exposed-copper</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-weathered-copper</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-oxidized-copper</loc><lastmod>2026-12-09</lastmod></url>
@@ -95,106 +95,106 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/stripped-pale-oak-wood</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/stripped-mangrove-wood</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/stripped-crimson-hyphae</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stripped-warped-hyphae</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-wood</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stripped-warped-hyphae</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-wood</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-wood</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-hyphae</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-hyphae</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-wood</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-hyphae</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-hyphae</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/tinted-glass</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/lapis-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/sandstone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-sandstone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cut-sandstone</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-wool</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-wool</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-wool</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-wool</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/moss-carpet</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-moss-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-mosaic-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-stone-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/sandstone-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/sandstone-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cut-sandstone-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobblestone-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobblestone-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mud-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/nether-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cut-red-sandstone-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/prismarine-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/prismarine-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-prismarine-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bricks</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bookshelf</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-bookshelf</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-bookshelf</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/chiseled-bookshelf.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/decorated-pot</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/torch</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/end-rod</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-block</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-block</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-pillar</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purpur-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chest</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/crafting-table</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/furnace</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/ladder</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobblestone-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobblestone-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/snow</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/snow-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/clay</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jukebox</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-fence</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-fence</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jukebox</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/jukebox.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-fence</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-fence</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/jack-o-lantern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-basalt</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/soul-torch</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/glowstone</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-bricks</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-bricks</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-stone-bricks</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-stone-bricks</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/packed-mud</loc><lastmod>2026-12-20</lastmod></url>
@@ -215,25 +215,25 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/nether-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/enchanting-table</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/end-stone-bricks</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/sandstone-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/sandstone-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/ender-chest</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/emerald-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-mosaic-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/beacon</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobblestone-wall</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone-wall</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobblestone-wall</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone-wall</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/brick-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/prismarine-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone-wall</loc><lastmod>2026-12-09</lastmod></url>
@@ -247,19 +247,19 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/sandstone-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/end-stone-brick-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/diorite-wall</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blackstone-wall</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blackstone-wall</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-brick-wall</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobbled-deepslate-wall</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobbled-deepslate-wall</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-deepslate-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/deepslate-brick-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/deepslate-tile-wall</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/anvil</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-quartz-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-block</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-block</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-bricks</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-pillar</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/quartz-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/white-terracotta</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-terracotta</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-terracotta</loc><lastmod>2026-12-09</lastmod></url>
@@ -277,22 +277,22 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/red-terracotta</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/black-terracotta</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/hay-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-carpet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-carpet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-carpet</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-carpet</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/packed-ice</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/white-stained-glass</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-stained-glass</loc><lastmod>2026-12-09</lastmod></url>
@@ -333,10 +333,10 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/prismarine-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-prismarine-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/sea-lantern</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-red-sandstone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cut-red-sandstone</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-sandstone-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/magma-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/nether-wart-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/red-nether-bricks</loc><lastmod>2026-12-09</lastmod></url>
@@ -364,9 +364,9 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-red-sandstone-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-stone-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-diorite-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/end-stone-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-sandstone-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-quartz-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/granite-stairs</loc><lastmod>2026-12-09</lastmod></url>
@@ -374,7 +374,7 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/red-nether-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-andesite-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/diorite-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobbled-deepslate-stairs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobbled-deepslate-stairs</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-deepslate-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/deepslate-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/deepslate-tile-stairs</loc><lastmod>2026-12-09</lastmod></url>
@@ -382,7 +382,7 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-red-sandstone-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-stone-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-diorite-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mossy-cobblestone-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/end-stone-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-sandstone-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/smooth-quartz-slab</loc><lastmod>2026-12-09</lastmod></url>
@@ -391,113 +391,113 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/red-nether-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-andesite-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/diorite-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobbled-deepslate-slab</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cobbled-deepslate-slab</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-deepslate-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/deepslate-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/deepslate-tile-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/scaffolding</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/scaffolding</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/scaffolding.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/redstone</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/redstone-torch</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/redstone-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/repeater</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/comparator</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/piston</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/repeater</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/comparator</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/piston</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/sticky-piston</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/slime-block</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/honey-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/observer</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/observer</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/observer.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/hopper</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dispenser</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dropper</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lectern</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/target</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lever</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lightning-rod</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/daylight-detector</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/calibrated-sculk-sensor</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/tripwire-hook</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dispenser</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dropper</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lectern</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/lectern.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/target</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/target.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lever</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lightning-rod</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/lightning-rod.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/daylight-detector</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/daylight-detector.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/calibrated-sculk-sensor</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/calibrated-sculk-sensor.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/tripwire-hook</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/tripwire-hook.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/trapped-chest</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/tnt</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/redstone-lamp</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/note-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-button</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-button</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-button</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-button</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stone-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/light-weighted-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/heavy-weighted-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-pressure-plate</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-pressure-plate</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/iron-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-door</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-door</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-door</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-door</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/copper-door</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-copper-door</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-exposed-copper-door</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-weathered-copper-door</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-oxidized-copper-door</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/iron-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-trapdoor</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/copper-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-copper-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-exposed-copper-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-weathered-copper-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/waxed-oxidized-copper-trapdoor</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-fence-gate</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-fence-gate</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/powered-rail</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/detector-rail</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/rail</loc><lastmod>2026-12-09</lastmod></url>
@@ -509,28 +509,28 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/hopper-minecart</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/carrot-on-a-stick</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-fungus-on-a-stick</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-boat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-boat</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-chest-boat</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-raft</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-chest-raft</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/turtle-helmet</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/wolf-armor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/turtle-helmet</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/turtle-helmet.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/wolf-armor</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/wolf-armor.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/flint-and-steel</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bowl</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bow</loc><lastmod>2026-12-09</lastmod></url>
@@ -593,18 +593,18 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/golden-boots</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/painting</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/golden-apple</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-sign</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-sign</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/jungle-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/acacia-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cherry-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/dark-oak-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pale-oak-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mangrove-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bamboo-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crimson-sign</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/warped-sign</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/oak-hanging-sign</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/spruce-hanging-sign</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/birch-hanging-sign</loc><lastmod>2026-12-09</lastmod></url>
@@ -624,11 +624,11 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/book</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/slime-ball</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/compass</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/recovery-compass</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/recovery-compass</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/recovery-compass.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bundle</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/fishing-rod</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/clock</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/spyglass</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/spyglass</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/spyglass.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/white-dye</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-dye</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-dye</loc><lastmod>2026-12-09</lastmod></url>
@@ -647,24 +647,24 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bone-meal</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/sugar</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cake</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-bed</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-bed</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-bed</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-bed</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/cookie</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/crafter</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/crafter</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/crafter.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/shears</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/dried-kelp</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/pumpkin-seeds</loc><lastmod>2026-12-20</lastmod></url>
@@ -675,14 +675,14 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/blaze-powder</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/magma-cream</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/brewing-stand</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cauldron</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cauldron</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/cauldron.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/ender-eye</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/glistering-melon-slice</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/fire-charge</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/wind-charge</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/writable-book</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/mace</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/item-frame</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/mace</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/mace.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/item-frame</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/item-frame.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/glow-item-frame</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/flower-pot</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/map</loc><lastmod>2026-12-20</lastmod></url>
@@ -692,24 +692,24 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/rabbit-stew</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/armor-stand</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/leather-horse-armor</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lead</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-banner</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/end-crystal</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lead</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/lead.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/white-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/magenta-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-blue-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/yellow-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lime-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/pink-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/gray-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/light-gray-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cyan-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/purple-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blue-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/brown-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/green-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/red-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/black-banner</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/end-crystal</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/end-crystal.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/beetroot-soup</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/spectral-arrow</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/shield</loc><lastmod>2026-12-09</lastmod></url>
@@ -717,40 +717,40 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/music-disc-5</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/crossbow</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/suspicious-stew</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/loom</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/loom</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/loom.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/flower-banner-pattern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/creeper-banner-pattern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/skull-banner-pattern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/mojang-banner-pattern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/field-masoned-banner-pattern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/bordure-indented-banner-pattern</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/composter</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/barrel</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/smoker</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blast-furnace</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/cartography-table</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/fletching-table</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/grindstone</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/smithing-table</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/stonecutter</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/composter</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/composter.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/barrel</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/smoker</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/smoker.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blast-furnace</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/blast-furnace.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/cartography-table</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/cartography-table.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/fletching-table</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/fletching-table.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/grindstone</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/grindstone.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/smithing-table</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/smithing-table.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/stonecutter</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/stonecutter.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/lantern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/soul-lantern</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/campfire</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/soul-campfire</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/beehive</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/soul-campfire</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/soul-campfire.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/beehive</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/beehive.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/honey-bottle</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/honeycomb-block</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/lodestone</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blackstone-slab</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/blackstone-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/lodestone</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/lodestone.png</image:loc></image:image></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blackstone-slab</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/blackstone-stairs</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-stairs</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/chiseled-polished-blackstone</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-bricks</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-brick-slab</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/polished-blackstone-brick-stairs</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/respawn-anchor</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/respawn-anchor</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://mark-craft-ko.vercel.app/assets/cards/respawn-anchor.png</image:loc></image:image></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/candle</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/white-candle</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/orange-candle</loc><lastmod>2026-12-09</lastmod></url>
@@ -770,24 +770,24 @@
   <url><loc>https://mark-craft-ko.vercel.app/recipe/black-candle</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/brush</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/netherite-upgrade-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/sentry-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/sentry-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/dune-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/coast-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/wild-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/ward-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/coast-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/wild-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/ward-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/eye-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/vex-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/vex-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/tide-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/snout-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/snout-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/rib-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/spire-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/wayfinder-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/shaper-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/silence-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/silence-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/raiser-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/host-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/flow-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://mark-craft-ko.vercel.app/recipe/bolt-armor-trim-smithing-template</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://mark-craft-ko.vercel.app/recipe/bolt-armor-trim-smithing-template</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/copper-grate</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/exposed-copper-grate</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://mark-craft-ko.vercel.app/recipe/weathered-copper-grate</loc><lastmod>2026-12-20</lastmod></url>

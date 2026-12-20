@@ -12,3 +12,4 @@ npm run prerender
 - `assets/guides.js`: 검색 많은 아이템의 추가 설명과 검색 결과 문구 (직접 수정하는 파일)
 - `assets/app.js`, `assets/app.css`: 사이트 동작과 디자인 (직접 수정하는 파일)
 - `index.html`, `recipes.html`, `recipe/*.html`, `sitemap.xml`: 빌드가 만드는 파일 (직접 고치지 마세요)
+- `assets/cards/*.png`: 조합법 그림. `assets/guides.js`의 `__cards` 목록을 고친 뒤 `scripts/make-cards.py`로 만듭니다.

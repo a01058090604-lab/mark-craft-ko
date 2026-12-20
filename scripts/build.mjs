@@ -144,8 +144,9 @@ for (const f of await readdir(path.join(ROOT, 'recipe'))) {
 }
 
 // sitemap.xml
+const cards = new Set(window.__cards.map(id => app.recipePath(id)));
 const all = ['/', '/recipes', ...urls];
-const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  all.map(u => '  <url><loc>' + SITE + u + '</loc><lastmod>' + dates.get(u) + '</lastmod></url>').join('\n') + '\n</urlset>\n';
+const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
+  all.map(u => '  <url><loc>' + SITE + u + '</loc><lastmod>' + dates.get(u) + '</lastmod>' + (cards.has(u) ? '<image:image><image:loc>' + SITE + '/assets/cards/' + u.slice(8) + '.png</image:loc></image:image>' : '') + '</url>').join('\n') + '\n</urlset>\n';
 await writeFile(path.join(ROOT, 'sitemap.xml'), sitemap);
 console.log('완료: 레시피 페이지', urls.length, '개 + 홈 + 전체 목록, sitemap', all.length, '개 URL');
