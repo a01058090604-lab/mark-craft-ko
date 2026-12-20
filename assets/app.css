@@ -104,3 +104,13 @@ a.item-card .recipe-btn{display:flex;align-items:center;justify-content:center}
 .hero .hero-title{font-size:clamp(36px,5.3vw,68px);line-height:1.12;letter-spacing:-2.5px;margin:0;text-shadow:0 5px 0 #10181d,0 8px 16px #000b;font-weight:1000}.hero .hero-title span{display:block;color:var(--green);font-size:1.08em}
 .brand,.back{color:var(--white)}
 .all-recipes{margin-top:22px}
+
+.guide-panel h3{font-size:17px;margin:24px 0 10px;color:#f4f8f1}
+.guide-panel p,.guide-panel li{color:#d3dde0;line-height:1.8;font-size:14px}
+.guide-panel p{margin:0 0 10px}.guide-panel ol,.guide-panel ul{margin:0 0 12px;padding-left:22px}
+.guide-panel li::marker{color:var(--green)}.guide-panel b{color:#fff}
+.guide-panel a{color:#dff5cb;text-decoration:underline;text-underline-offset:3px}.guide-panel a:hover{color:var(--green)}
+.guide-panel .guide-tip{border:1px solid #3c5a3a;background:#10231a;border-radius:9px;padding:10px 13px;color:#e3f2d8}
+.guide-panel pre{margin:0 0 14px;padding:12px 13px;background:#03090d;border:1px solid #304750;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.6;color:#c9f29a;user-select:all}
+.guide-table{overflow-x:auto;margin:0 0 12px}.guide-table table{width:100%;border-collapse:collapse;font-size:14px}
+.guide-table th,.guide-table td{border:1px solid #304750;padding:9px 11px;text-align:left;line-height:1.5;color:#d3dde0}.guide-table th{background:#0b1820;color:#f4f8f1}

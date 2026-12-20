@@ -75,6 +75,15 @@ function relatedItems(item){const same=items.filter(x=>x.recipeRaw&&x.id!==item.
 function recipeSummary(item){const r=item.recipeRaw;if(!r)return '';const p=recipeParts(item);const mats=p.materials.map(([id,name,count,group])=>(group?group.label:name)+' '+count+'개');const cnt=resultCount(r);const size=recipeShapeSize(r);let text=josa(item.name,'은','는')+' ';if(/furnace|smoker|campfire|stonecutter|smithing|blast_furnace/i.test(r.type||'')){text+=(mats.length?euro(mats.join(', ')):'재료로')+' 만들 수 있으며, 작업대가 아닌 전용 블록에서 제작합니다.'}else{text+=(mats.length?euro(mats.join(', ')):'재료로')+' 만들 수 있어요. 한 번 조합하면 '+cnt+'개가 나옵니다.';if(size&&size.w<=2&&size.h<=2)text+=' 2×2 칸에 들어가는 조합법이라 작업대 없이 인벤토리 제작칸에서도 만들 수 있어요.';else text+=' 3×3 칸이 필요해서 작업대에서 만들어야 해요.';if(!(r.inShape||r.shape||r.pattern))text+=' 재료 위치는 자유롭게 놓아도 됩니다.'}const uses=getUses(item.id);if(uses.length)text+=' '+josa(item.name,'은','는')+' '+uses.slice(0,3).map(x=>x.name).join(', ')+' 등 '+uses.length+'가지 아이템의 재료로도 쓰여요.';text+=' (분류: '+(item.category||'기타')+', 자바 에디션 1.21 기준)';return text}
 function linkChip(x){const li=document.createElement('li');const a=document.createElement('a');a.href=recipePath(x.id);a.append(makeImg(x.id));a.append(document.createTextNode(x.name+' 조합법'));a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();navigateToRecipe(x.id)};li.append(a);return li}
 function renderLinks(item){const uses=getUses(item.id).slice(0,16);if($('usesList')){$('usesTitle').textContent=euro(item.name)+' 만들 수 있는 아이템';$('usesList').replaceChildren(...uses.map(linkChip));$('usesPanel').hidden=!uses.length}const rel=relatedItems(item);if($('relatedList')){$('relatedTitle').textContent='같은 분류('+(item.category||'기타')+')의 다른 조합법';$('relatedList').replaceChildren(...rel.map(linkChip));$('relatedPanel').hidden=!rel.length}}
+// 검색이 많은 아이템의 추가 설명(assets/guides.js). 설명이 없는 아이템에서는 칸 자체를 만들지 않습니다.
+const guideFor=id=>(window.__guides||{})[id]||null;
+function renderGuide(item){
+ $('guidePanel')?.remove();
+ const g=guideFor(item.id);if(!g)return;
+ const s=document.createElement('section');s.className='panel related-panel guide-panel';s.id='guidePanel';
+ s.innerHTML='<h2 class="panel-heading">📖 <span>'+g.heading+'</span></h2>'+g.html;
+ $('usesPanel').before(s);
+}
 function navigateToRecipe(id){
  const slug=String(id||'').replace(/^minecraft:/,'').replace(/_/g,'-');
  history.pushState({},'', '/recipe/'+slug);
@@ -90,6 +99,8 @@ function updateSeo(title,description,path,item){
  canonical.href='https://mark-craft-ko.vercel.app'+path;
  const ogTitle=document.querySelector('meta[property="og:title"]');if(ogTitle)ogTitle.content=title;
  const ogDesc=document.querySelector('meta[property="og:description"]');if(ogDesc)ogDesc.content=description;
+ const twTitle=document.querySelector('meta[name="twitter:title"]');if(twTitle)twTitle.content=title;
+ const twDesc=document.querySelector('meta[name="twitter:description"]');if(twDesc)twDesc.content=description;
  const ogUrl=document.querySelector('meta[property="og:url"]');if(ogUrl)ogUrl.content=canonical.href;
  const schema=document.getElementById('seoStructuredData');
  if(schema){
@@ -126,7 +137,7 @@ function route(){
  if(slug){
   const item=itemById.get(slug)||items.find(x=>x.id===slug);
   if(item&&item.recipeRaw){
-   $('home').style.display='none';$('recipePage').classList.add('show');renderRecipe(item);window.scrollTo(0,0);
+   $('home').style.display='none';$('recipePage').classList.add('show');renderRecipe(item);renderGuide(item);window.scrollTo(0,0);
    const path='/recipe/'+String(item.id).replace(/_/g,'-');
    const mats=recipeParts(item).materials.map(([id,name,count,group])=>(group?group.label:name)+' '+count+'개').join(', ');
    const r=item.recipeRaw,size=recipeShapeSize(r),cnt=resultCount(r),station=/furnace|smoker|campfire|stonecutter|smithing|blast_furnace/i.test(r.type||'');
@@ -134,7 +145,8 @@ function route(){
    const uses=getUses(item.id).length;
    const title='마크 '+item.name+' 조합법'+(mats&&mats.length<=18?' ('+mats+')':'')+' - 배치 그림으로 한눈에';
    const desc='✅ 재료: '+(mats||'조합법 참고')+' ✅ '+where+' ✅ 한 번에 '+cnt+'개 제작. '+item.name+' 만드는 법을 조합대 배치 그림으로 바로 확인하세요.'+(uses?' '+euro(item.name)+' 만드는 아이템 '+uses+'가지도 함께 정리했어요.':'');
-   updateSeo(title,desc,path,item);
+   const guide=guideFor(item.id);
+   updateSeo(guide?guide.title:title,guide?guide.desc:desc,path,item);
    return;
   }
  }
@@ -192,7 +204,7 @@ async function loadEdition(edition){
    }
    const preparedItems=rawItems.map(raw=>{
     const id=String(raw.name||'').replace(/^minecraft:/,'');
-    const usesCharcoal=r=>gridFromRecipe(r,numeric).includes('charcoal');const variants=(recipesByOutput.get(id)||[]).slice().sort((a,b)=>usesCharcoal(a)-usesCharcoal(b));
+    const usesCharcoal=r=>gridFromRecipe(r,numeric).includes('charcoal');const variants=(id==='air'?[]:recipesByOutput.get(id)||[]).slice().sort((a,b)=>usesCharcoal(a)-usesCharcoal(b));
     const r=variants[0]||null;
     const aliases=[id.replace(/_/g,' '),id,...(searchAliases[id]||[]),...(extraSearchAliases[id]||[])];
     const name=humanName(id,raw.displayName);
@@ -239,7 +251,7 @@ async function loadEdition(edition){
   if(location.pathname.startsWith('/recipe/')||location.hash.startsWith('#/recipe/'))route();
  }
 }
-function renderPopular(){const preferred=['diamond_pickaxe','crafting_table','chest','torch','furnace','iron_ingot','bow','diamond'];const list=preferred.map(id=>itemById.get(id)).filter(Boolean);if(list.length||!$('popular').querySelector('a'))$('popular').replaceChildren(...list.map(card));if(!list.length&&!$('popular').children.length)$('popular').innerHTML='<div class="empty">데이터를 불러오는 중입니다…</div>'}
+function renderPopular(){const preferred=['armor_stand','ender_eye','brush','hopper','paper','bread','crafting_table','diamond_pickaxe'];const list=preferred.map(id=>itemById.get(id)).filter(Boolean);if(list.length||!$('popular').querySelector('a'))$('popular').replaceChildren(...list.map(card));if(!list.length&&!$('popular').children.length)$('popular').innerHTML='<div class="empty">데이터를 불러오는 중입니다…</div>'}
 function starterItems(){return ['crafting_table','stick','wooden_pickaxe','stone_pickaxe','iron_pickaxe','diamond_pickaxe','torch','chest','furnace','iron_sword','diamond_sword','white_bed','bread','paper','book','shield'].map(id=>({id,name:humanName(id),aliases:[id],desc:'기본 아이템',recipeRaw:null,category:classify(id)}))}
 $('search').addEventListener('input',renderSuggestions);$('search').addEventListener('keydown',e=>{if(e.key==='Enter')runSearch($('search').value);if(e.key==='Escape')$('suggestions').classList.remove('show')});$('goSearch').onclick=()=>runSearch($('search').value);$('focusSearch').onclick=()=>$('search').focus();$('showMore').onclick=()=>runSearch('');$('allCategories').onclick=()=>document.querySelector('.categories').scrollIntoView({behavior:'smooth'});$('editionJava').onclick=()=>loadEdition('java');$('editionBedrock').onclick=()=>loadEdition('bedrock');document.addEventListener('click',e=>{if(!e.target.closest('.hero'))$('suggestions').classList.remove('show')});window.addEventListener('hashchange',route);window.addEventListener('popstate',route);if(!window.__PRERENDER__){renderCategories();renderPopular();route();loadEdition('java');}
 window.__app={loadEdition,route,recipeSummary,relatedItems,getUses,recipePath,texture,get items(){return items}};
