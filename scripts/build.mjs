@@ -3,9 +3,10 @@
 // 하는 일: 브라우저에서 쓰는 assets/app.js를 가짜 DOM(linkedom)에서 그대로 실행해
 //          홈, /recipes, /recipe/<아이템> 페이지를 미리 렌더링한 HTML로 저장합니다.
 //          검색엔진이 JavaScript를 실행하지 않아도 조합법 내용을 읽을 수 있게 됩니다.
-import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import vm from 'node:vm';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseHTML } from 'linkedom';
@@ -17,6 +18,28 @@ const today = new Date().toISOString().slice(0, 10);
 
 const template = await readFile(path.join(ROOT, 'src/template.html'), 'utf8');
 const appJs = await readFile(path.join(ROOT, 'assets/app.js'), 'utf8');
+const guidesJs = await readFile(path.join(ROOT, 'assets/guides.js'), 'utf8');
+const appCss = await readFile(path.join(ROOT, 'assets/app.css'), 'utf8');
+
+// assets는 7일간 캐시되므로, 내용이 바뀌면 주소(?v=)도 바꿔 방문자가 바로 새 파일을 받게 합니다.
+const version = createHash('sha256').update(appJs + guidesJs + appCss).digest('hex').slice(0, 8);
+const withVersion = html => html.replace(/(\/assets\/(?:app|guides)\.(?:js|css))"/g, '$1?v=' + version + '"');
+
+// sitemap의 수정일은 제목·설명·본문이 실제로 바뀐 페이지만 오늘로 바꿉니다.
+const oldDates = new Map();
+if (existsSync(path.join(ROOT, 'sitemap.xml'))) {
+  const old = await readFile(path.join(ROOT, 'sitemap.xml'), 'utf8');
+  for (const m of old.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)</g)) oldDates.set(m[1], m[2]);
+}
+const visible = html => [/<title>[^<]*/, /<meta name="description"[^>]*/, html.includes('class="recipe-page show"') ? /<section class="recipe-page[\s\S]*<\/main>/ : /<main>[\s\S]*<\/main>/].map(r => html.match(r)?.[0]).join().replace(/<p id="recipeDesc">[^<]*<\/p>/, '');
+const dates = new Map();
+async function save(url, file, html) {
+  const full = path.join(ROOT, file);
+  const before = existsSync(full) ? await readFile(full, 'utf8') : '';
+  const same = before && visible(before) === visible(html);
+  dates.set(url, (same && oldDates.get(SITE + url)) || today);
+  await writeFile(full, withVersion(html));
+}
 
 // 외부 데이터(PrismarineJS, 한국어 번역)는 한 번 받아 .cache에 저장합니다.
 async function cachedFetch(url) {
@@ -46,6 +69,7 @@ const ctx = vm.createContext({
   setTimeout, clearTimeout,
 });
 window.scrollTo = noop;
+vm.runInContext(guidesJs, ctx, { filename: 'guides.js' });
 vm.runInContext(appJs, ctx, { filename: 'app.js' });
 const app = window.__app;
 await app.loadEdition('java');
@@ -68,20 +92,23 @@ function stripHome(html) {
     .replace(/<h1>마인크래프트<span>아이템 조합법<\/span><\/h1>/, '<p class="hero-title">마인크래프트<span>아이템 조합법</span></p>');
 }
 
-// 이전 빌드 결과 정리
-await rm(path.join(ROOT, 'recipe'), { recursive: true, force: true });
+// 홈: 레시피를 하나도 렌더링하지 않은 상태에서 먼저 저장해야 다른 아이템 내용이 섞이지 않습니다.
+await save('/', 'index.html', render('/'));
+
 await mkdir(path.join(ROOT, 'recipe'), { recursive: true });
 
 const urls = [];
 for (const item of items) {
   const p = app.recipePath(item.id);
   const html = stripHome(render(p));
-  await writeFile(path.join(ROOT, p.slice(1) + '.html'), html);
+  await save(p, p.slice(1) + '.html', html);
   urls.push(p);
 }
 
-// 홈
-await writeFile(path.join(ROOT, 'index.html'), render('/'));
+// 더 이상 없는 아이템의 페이지 정리
+for (const f of await readdir(path.join(ROOT, 'recipe'))) {
+  if (!urls.includes('/recipe/' + f.replace(/\.html$/, ''))) await rm(path.join(ROOT, 'recipe', f));
+}
 
 // 전체 조합법 목록 페이지 (/recipes): 모든 레시피로 가는 링크 모음
 {
@@ -111,14 +138,14 @@ await writeFile(path.join(ROOT, 'index.html'), render('/'));
     '@context': 'https://schema.org', '@type': 'CollectionPage', name: d.title, description: desc, url: SITE + '/recipes', inLanguage: 'ko-KR',
   });
   d.querySelector('main').innerHTML = body;
-  d.querySelector('script[src="/assets/app.js"]').remove();
+  d.querySelectorAll('script[src^="/assets/"]').forEach(x => x.remove());
   d.querySelectorAll('.nav a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '/recipes'));
-  await writeFile(path.join(ROOT, 'recipes.html'), '<!doctype html>\n' + d.documentElement.toString());
+  await save('/recipes', 'recipes.html', '<!doctype html>\n' + d.documentElement.toString());
 }
 
 // sitemap.xml
 const all = ['/', '/recipes', ...urls];
 const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  all.map(u => '  <url><loc>' + SITE + u + '</loc><lastmod>' + today + '</lastmod></url>').join('\n') + '\n</urlset>\n';
+  all.map(u => '  <url><loc>' + SITE + u + '</loc><lastmod>' + dates.get(u) + '</lastmod></url>').join('\n') + '\n</urlset>\n';
 await writeFile(path.join(ROOT, 'sitemap.xml'), sitemap);
 console.log('완료: 레시피 페이지', urls.length, '개 + 홈 + 전체 목록, sitemap', all.length, '개 URL');

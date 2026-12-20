@@ -61,7 +61,7 @@ function renderCategories(){const host=$('categories');host.replaceChildren();co
 function renderResults(found){$('resultGrid').replaceChildren();$('results').classList.add('show');$('panelSearchStatus')?.remove();if(!found.length){const e=document.createElement('div');e.className='empty';e.textContent='검색 결과가 없어요. 다른 검색어를 입력해 보세요.';$('resultGrid').append(e)}else found.slice(0,180).forEach(x=>$('resultGrid').append(card(x)));}
 function runSearch(q){$('search').value=q;renderResults(matches(q));$('results').scrollIntoView({behavior:'smooth',block:'start'});$('suggestions').classList.remove('show')}
 function renderSuggestions(){const host=$('suggestions'),q=$('search').value.trim();host.replaceChildren();if(!q){host.classList.remove('show');return}const found=matches(q).slice(0,7);if(!found.length){host.classList.remove('show');return}found.forEach(item=>{const b=document.createElement('button');b.className='suggestion';b.append(makeImg(item.id));const text=document.createElement('span');const strong=document.createElement('strong');strong.textContent=item.name;const small=document.createElement('small');small.textContent=item.recipeRaw?'조합법 있음':'아이템 정보';text.append(strong,small);b.append(text);b.onclick=()=>navigateToRecipe(item.id);host.append(b)});host.classList.add('show')}
-function renderRecipe(item){for(const target of [$('recipeImage'),$('outputImage')]){target.classList.toggle('chest-icon',item.id==='chest');target.style.imageRendering=item.id==='chest'?'auto':'pixelated';target.src=texture(item.id);renderIsoIcon(target,item.id);target.onerror=()=>{if(target.dataset.isoRendered)return;if(item.id==='chest'){target.style.visibility='hidden';return}if(!target.dataset.fallback){target.dataset.fallback='item';target.src=fallbackTexture(item.id)}else if(target.dataset.fallback==='item'){target.dataset.fallback='block';target.src=fallbackBlockTexture(item.id)}else target.style.visibility='hidden'}}$('recipeName').textContent=item.name;$('recipeDesc').textContent=item.desc||'마인크래프트 아이템';if($('crumbName'))$('crumbName').textContent=item.name+' 조합법';if($('recipeSummary'))$('recipeSummary').textContent=recipeSummary(item);renderLinks(item);const p=recipeParts(item);$('note').textContent=p.note;const grid=$('craftGrid');grid.replaceChildren();let arr=p.grid||[];if(arr.length===4)arr=[arr[0],arr[1],null,arr[2],arr[3],null,null,null,null];while(arr.length<9)arr.push(null);arr.slice(0,9).forEach(id=>{const slot=document.createElement('div');slot.className='slot';if(id)slot.append(makeImg(id));grid.append(slot)});const mats=$('materials');mats.replaceChildren();if(!p.materials.length){const msg=document.createElement('p');msg.textContent='표시할 재료 정보가 없습니다.';mats.append(msg)}p.materials.forEach(([id,name,count,group])=>{const row=document.createElement('div');row.className='material';const displayId=group&&group.key==='planks'?'oak_planks':group&&group.key==='stone'?'cobblestone':id;row.append(makeImg(displayId));const label=document.createElement('span');label.textContent=group&&group.key==='planks'?'참나무 판자':group&&group.key==='stone'?'조약돌':name;const n=document.createElement('b');n.textContent='× '+count;row.append(label,n);mats.append(row);if(group){const alt=document.createElement('small');alt.className='alternative-note';alt.textContent='다른 재료도 가능: '+group.example+' (버전에 따라 다를 수 있어요)';mats.append(alt)}});if(p.variants&&p.variants.length>1){const box=document.createElement('div');box.className='recipe-variants';const title=document.createElement('strong');title.textContent='다른 조합법';box.append(title);p.variants.slice(1,8).forEach((r,i)=>{const line=document.createElement('p');const ids=(r.inShape||r.ingredients||r.input||[]).flat(Infinity).map(x=>asItemId(x,window.__numericItems||new Map())).filter(Boolean);line.textContent='조합법 '+(i+2)+': '+[...new Set(ids)].map(humanName).join(' + ');box.append(line)});mats.append(box)}}
+function renderRecipe(item){for(const target of [$('recipeImage'),$('outputImage')]){target.classList.toggle('chest-icon',item.id==='chest');target.style.imageRendering=item.id==='chest'?'auto':'pixelated';target.src=texture(item.id);renderIsoIcon(target,item.id);target.onerror=()=>{if(target.dataset.isoRendered)return;if(item.id==='chest'){target.style.visibility='hidden';return}if(!target.dataset.fallback){target.dataset.fallback='item';target.src=fallbackTexture(item.id)}else if(target.dataset.fallback==='item'){target.dataset.fallback='block';target.src=fallbackBlockTexture(item.id)}else target.style.visibility='hidden'}}$('recipeName').textContent=item.name;if($('crumbName'))$('crumbName').textContent=item.name+' 조합법';if($('recipeSummary'))$('recipeSummary').textContent=recipeSummary(item);renderLinks(item);const p=recipeParts(item);$('note').textContent=p.note;const grid=$('craftGrid');grid.replaceChildren();let arr=p.grid||[];if(arr.length===4)arr=[arr[0],arr[1],null,arr[2],arr[3],null,null,null,null];while(arr.length<9)arr.push(null);arr.slice(0,9).forEach(id=>{const slot=document.createElement('div');slot.className='slot';if(id)slot.append(makeImg(id));grid.append(slot)});const mats=$('materials');mats.replaceChildren();if(!p.materials.length){const msg=document.createElement('p');msg.textContent='표시할 재료 정보가 없습니다.';mats.append(msg)}p.materials.forEach(([id,name,count,group])=>{const row=document.createElement('div');row.className='material';const displayId=group&&group.key==='planks'?'oak_planks':group&&group.key==='stone'?'cobblestone':id;row.append(makeImg(displayId));const label=document.createElement('span');label.textContent=group&&group.key==='planks'?'참나무 판자':group&&group.key==='stone'?'조약돌':name;const n=document.createElement('b');n.textContent='× '+count;row.append(label,n);mats.append(row);if(group){const alt=document.createElement('small');alt.className='alternative-note';alt.textContent='다른 재료도 가능: '+group.example+' (버전에 따라 다를 수 있어요)';mats.append(alt)}});if(p.variants&&p.variants.length>1){const box=document.createElement('div');box.className='recipe-variants';const title=document.createElement('strong');title.textContent='다른 조합법';box.append(title);p.variants.slice(1,8).forEach((r,i)=>{const line=document.createElement('p');const ids=(r.inShape||r.ingredients||r.input||[]).flat(Infinity).map(x=>asItemId(x,window.__numericItems||new Map())).filter(Boolean);line.textContent='조합법 '+(i+2)+': '+[...new Set(ids)].map(humanName).join(' + ');box.append(line)});mats.append(box)}}
 
 // ---- SEO용 공통 함수: 빌드 스크립트(사전 렌더링)와 브라우저가 같은 코드를 씁니다 ----
 function hasJong(w){const c=String(w||'').trim().slice(-1).charCodeAt(0);if(c>=0xAC00&&c<=0xD7A3)return (c-0xAC00)%28!==0;return /[013678lmn]$/i.test(String(w||'').trim())}
@@ -75,6 +75,15 @@ function relatedItems(item){const same=items.filter(x=>x.recipeRaw&&x.id!==item.
 function recipeSummary(item){const r=item.recipeRaw;if(!r)return '';const p=recipeParts(item);const mats=p.materials.map(([id,name,count,group])=>(group?group.label:name)+' '+count+'개');const cnt=resultCount(r);const size=recipeShapeSize(r);let text=josa(item.name,'은','는')+' ';if(/furnace|smoker|campfire|stonecutter|smithing|blast_furnace/i.test(r.type||'')){text+=(mats.length?euro(mats.join(', ')):'재료로')+' 만들 수 있으며, 작업대가 아닌 전용 블록에서 제작합니다.'}else{text+=(mats.length?euro(mats.join(', ')):'재료로')+' 만들 수 있어요. 한 번 조합하면 '+cnt+'개가 나옵니다.';if(size&&size.w<=2&&size.h<=2)text+=' 2×2 칸에 들어가는 조합법이라 작업대 없이 인벤토리 제작칸에서도 만들 수 있어요.';else text+=' 3×3 칸이 필요해서 작업대에서 만들어야 해요.';if(!(r.inShape||r.shape||r.pattern))text+=' 재료 위치는 자유롭게 놓아도 됩니다.'}const uses=getUses(item.id);if(uses.length)text+=' '+josa(item.name,'은','는')+' '+uses.slice(0,3).map(x=>x.name).join(', ')+' 등 '+uses.length+'가지 아이템의 재료로도 쓰여요.';text+=' (분류: '+(item.category||'기타')+', 자바 에디션 1.21 기준)';return text}
 function linkChip(x){const li=document.createElement('li');const a=document.createElement('a');a.href=recipePath(x.id);a.append(makeImg(x.id));a.append(document.createTextNode(x.name+' 조합법'));a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();navigateToRecipe(x.id)};li.append(a);return li}
 function renderLinks(item){const uses=getUses(item.id).slice(0,16);if($('usesList')){$('usesTitle').textContent=euro(item.name)+' 만들 수 있는 아이템';$('usesList').replaceChildren(...uses.map(linkChip));$('usesPanel').hidden=!uses.length}const rel=relatedItems(item);if($('relatedList')){$('relatedTitle').textContent='같은 분류('+(item.category||'기타')+')의 다른 조합법';$('relatedList').replaceChildren(...rel.map(linkChip));$('relatedPanel').hidden=!rel.length}}
+// 검색이 많은 아이템의 추가 설명(assets/guides.js). 설명이 없는 아이템에서는 칸 자체를 만들지 않습니다.
+const guideFor=id=>(window.__guides||{})[id]||null;
+function renderGuide(item){
+ $('guidePanel')?.remove();
+ const g=guideFor(item.id);if(!g)return;
+ const s=document.createElement('section');s.className='panel related-panel guide-panel';s.id='guidePanel';
+ s.innerHTML='<h2 class="panel-heading">📖 <span>'+g.heading+'</span></h2>'+g.html;
+ $('usesPanel').before(s);
+}
 function navigateToRecipe(id){
  const slug=String(id||'').replace(/^minecraft:/,'').replace(/_/g,'-');
  history.pushState({},'', '/recipe/'+slug);
@@ -90,6 +99,8 @@ function updateSeo(title,description,path,item){
  canonical.href='https://mark-craft-ko.vercel.app'+path;
  const ogTitle=document.querySelector('meta[property="og:title"]');if(ogTitle)ogTitle.content=title;
  const ogDesc=document.querySelector('meta[property="og:description"]');if(ogDesc)ogDesc.content=description;
+ const twTitle=document.querySelector('meta[name="twitter:title"]');if(twTitle)twTitle.content=title;
+ const twDesc=document.querySelector('meta[name="twitter:description"]');if(twDesc)twDesc.content=description;
  const ogUrl=document.querySelector('meta[property="og:url"]');if(ogUrl)ogUrl.content=canonical.href;
  const schema=document.getElementById('seoStructuredData');
  if(schema){
@@ -126,7 +137,7 @@ function route(){
  if(slug){
   const item=itemById.get(slug)||items.find(x=>x.id===slug);
   if(item&&item.recipeRaw){
-   $('home').style.display='none';$('recipePage').classList.add('show');renderRecipe(item);window.scrollTo(0,0);
+   $('home').style.display='none';$('recipePage').classList.add('show');renderRecipe(item);renderGuide(item);window.scrollTo(0,0);
    const path='/recipe/'+String(item.id).replace(/_/g,'-');
    const mats=recipeParts(item).materials.map(([id,name,count,group])=>(group?group.label:name)+' '+count+'개').join(', ');
    const r=item.recipeRaw,size=recipeShapeSize(r),cnt=resultCount(r),station=/furnace|smoker|campfire|stonecutter|smithing|blast_furnace/i.test(r.type||'');
@@ -134,7 +145,8 @@ function route(){
    const uses=getUses(item.id).length;
    const title='마크 '+item.name+' 조합법'+(mats&&mats.length<=18?' ('+mats+')':'')+' - 배치 그림으로 한눈에';
    const desc='✅ 재료: '+(mats||'조합법 참고')+' ✅ '+where+' ✅ 한 번에 '+cnt+'개 제작. '+item.name+' 만드는 법을 조합대 배치 그림으로 바로 확인하세요.'+(uses?' '+euro(item.name)+' 만드는 아이템 '+uses+'가지도 함께 정리했어요.':'');
-   updateSeo(title,desc,path,item);
+   const guide=guideFor(item.id);
+   updateSeo(guide?guide.title:title,guide?guide.desc:desc,path,item);
    return;
   }
  }
@@ -192,7 +204,7 @@ async function loadEdition(edition){
    }
    const preparedItems=rawItems.map(raw=>{
     const id=String(raw.name||'').replace(/^minecraft:/,'');
-    const usesCharcoal=r=>gridFromRecipe(r,numeric).includes('charcoal');const variants=(recipesByOutput.get(id)||[]).slice().sort((a,b)=>usesCharcoal(a)-usesCharcoal(b));
+    const usesCharcoal=r=>gridFromRecipe(r,numeric).includes('charcoal');const variants=(id==='air'?[]:recipesByOutput.get(id)||[]).slice().sort((a,b)=>usesCharcoal(a)-usesCharcoal(b));
     const r=variants[0]||null;
     const aliases=[id.replace(/_/g,' '),id,...(searchAliases[id]||[]),...(extraSearchAliases[id]||[])];
     const name=humanName(id,raw.displayName);
@@ -239,7 +251,7 @@ async function loadEdition(edition){
   if(location.pathname.startsWith('/recipe/')||location.hash.startsWith('#/recipe/'))route();
  }
 }
-function renderPopular(){const preferred=['diamond_pickaxe','crafting_table','chest','torch','furnace','iron_ingot','bow','diamond'];const list=preferred.map(id=>itemById.get(id)).filter(Boolean);if(list.length||!$('popular').querySelector('a'))$('popular').replaceChildren(...list.map(card));if(!list.length&&!$('popular').children.length)$('popular').innerHTML='<div class="empty">데이터를 불러오는 중입니다…</div>'}
+function renderPopular(){const preferred=['armor_stand','ender_eye','brush','hopper','paper','bread','crafting_table','diamond_pickaxe'];const list=preferred.map(id=>itemById.get(id)).filter(Boolean);if(list.length||!$('popular').querySelector('a'))$('popular').replaceChildren(...list.map(card));if(!list.length&&!$('popular').children.length)$('popular').innerHTML='<div class="empty">데이터를 불러오는 중입니다…</div>'}
 function starterItems(){return ['crafting_table','stick','wooden_pickaxe','stone_pickaxe','iron_pickaxe','diamond_pickaxe','torch','chest','furnace','iron_sword','diamond_sword','white_bed','bread','paper','book','shield'].map(id=>({id,name:humanName(id),aliases:[id],desc:'기본 아이템',recipeRaw:null,category:classify(id)}))}
 $('search').addEventListener('input',renderSuggestions);$('search').addEventListener('keydown',e=>{if(e.key==='Enter')runSearch($('search').value);if(e.key==='Escape')$('suggestions').classList.remove('show')});$('goSearch').onclick=()=>runSearch($('search').value);$('focusSearch').onclick=()=>$('search').focus();$('showMore').onclick=()=>runSearch('');$('allCategories').onclick=()=>document.querySelector('.categories').scrollIntoView({behavior:'smooth'});$('editionJava').onclick=()=>loadEdition('java');$('editionBedrock').onclick=()=>loadEdition('bedrock');document.addEventListener('click',e=>{if(!e.target.closest('.hero'))$('suggestions').classList.remove('show')});window.addEventListener('hashchange',route);window.addEventListener('popstate',route);if(!window.__PRERENDER__){renderCategories();renderPopular();route();loadEdition('java');}
 window.__app={loadEdition,route,recipeSummary,relatedItems,getUses,recipePath,texture,get items(){return items}};
